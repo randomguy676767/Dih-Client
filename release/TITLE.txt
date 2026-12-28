@@ -1,1 +1,1 @@
-Dih Client 1.15.0 - auto-updates
+Dih Client 1.16.0 - duel recaps, waypoint beams, seasons and more
